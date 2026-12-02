@@ -11,7 +11,7 @@ cybersecurity **internship / co-op** roles located in Canada.
 
 <!-- JOBS:START -->
 
-_Last updated: 2026-12-01 00:05 UTC · 30 open roles_
+_Last updated: 2026-12-02 08:59 UTC · 31 open roles_
 
 | Company | Role | Location | Work mode | Type | Posted | Deadline | Apply |
 |---|---|---|---|---|---|---|---|
@@ -44,6 +44,7 @@ _Last updated: 2026-12-01 00:05 UTC · 30 open roles_
 | Tenstorrent University | AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada) | Toronto, Ontario, Canada | Not specified | Intern / Co-op | 2026-10-06 | Not specified | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007) |
 | Tenstorrent University | GTM (FAE & Customer Success) and Product Intern | Santa Clara, California, United States; Toronto, Ontario, Canada | Not specified | Intern / Co-op | 2026-10-28 | Not specified | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5274249007) |
 | Tenstorrent University | Hardware Intern - AI HW & SoC (Canada) | Ottawa, Ontario, Canada; Toronto, Ontario, Canada | Not specified | Intern / Co-op | 2026-10-06 | Not specified | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007) |
+| Tenstorrent University | IT Systems Administrator Co-Op | Toronto, Ontario, Canada | Not specified | Intern / Co-op | 2026-12-01 | Not specified | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007) |
 | Tenstorrent University | Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada) | Toronto, Ontario, Canada; Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | Not specified | Intern / Co-op | 2026-10-14 | Not specified | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007) |
 
 <!-- JOBS:END -->
