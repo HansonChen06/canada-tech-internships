@@ -154,18 +154,18 @@
     "workplace_type": "Hybrid"
   },
   {
-    "id": "9fb1fec1902f4b8f4abc",
-    "company": "Magnet Forensics",
-    "title": "Software Developer Co-op (Winter 2027)",
-    "location": "Waterloo / Ottawa / Ontario",
-    "url": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
-    "source": "lever",
-    "first_seen": "2026-10-10",
+    "id": "c45b3219ff351b37f902",
+    "company": "Capital One Canada",
+    "title": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
+    "location": "Toronto, ON",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
+    "source": "workday",
+    "first_seen": "2026-12-15",
     "last_seen": "2026-12-16",
-    "posted_date": "2026-09-18",
+    "posted_date": "2026-12-14",
     "deadline": "Not specified",
-    "employment_type": "Co-op",
-    "workplace_type": "hybrid"
+    "employment_type": "Full time",
+    "workplace_type": "Not specified"
   },
   {
     "id": "f29b4280456d4bf04d92",
@@ -196,34 +196,6 @@
     "workplace_type": "Not specified"
   },
   {
-    "id": "b7f64f40aee6d054effc",
-    "company": "Capital One Canada",
-    "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
-    "location": "Toronto, ON",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-    "source": "workday",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-16",
-    "posted_date": "2026-12-14",
-    "deadline": "Not specified",
-    "employment_type": "Full time",
-    "workplace_type": "Not specified"
-  },
-  {
-    "id": "c45b3219ff351b37f902",
-    "company": "Capital One Canada",
-    "title": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
-    "location": "Toronto, ON",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
-    "source": "workday",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-16",
-    "posted_date": "2026-12-14",
-    "deadline": "Not specified",
-    "employment_type": "Full time",
-    "workplace_type": "Not specified"
-  },
-  {
     "id": "d3cf5e81fe5ee5f5d6ea",
     "company": "Capital One Canada",
     "title": "Intern, Data Analytics Engineering - Summer 2027",
@@ -238,11 +210,11 @@
     "workplace_type": "Not specified"
   },
   {
-    "id": "48e6a16d444378d31af2",
+    "id": "c0bf425236c97372e872",
     "company": "Capital One Canada",
-    "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+    "title": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
     "location": "Toronto, ON",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
     "source": "workday",
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-16",
@@ -266,11 +238,25 @@
     "workplace_type": "Not specified"
   },
   {
-    "id": "c0bf425236c97372e872",
+    "id": "48e6a16d444378d31af2",
     "company": "Capital One Canada",
-    "title": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
+    "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
     "location": "Toronto, ON",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+    "source": "workday",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
+    "posted_date": "2026-12-14",
+    "deadline": "Not specified",
+    "employment_type": "Full time",
+    "workplace_type": "Not specified"
+  },
+  {
+    "id": "b7f64f40aee6d054effc",
+    "company": "Capital One Canada",
+    "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+    "location": "Toronto, ON",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
     "source": "workday",
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-16",
